@@ -1,6 +1,6 @@
 The power supply of devices (e.g. laser scanner, kinect...) that are connected to the base
 can be individually controlled. For that a `kobuki_msgs/ExternalPower` message needs to be 
-published to the topic `mobile_base/commands/external_power`.
+published to the topic `/mobile_base/commands/external_power`.
 
 The `ExternalPower` message needs to contain two uint8 number attributes: `source` and `state`.
 
